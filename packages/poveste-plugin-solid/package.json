@@ -97,7 +97,7 @@
     "poveste": "workspace:*",
     "solid-js": "^1.9.19",
     "typescript": "catalog:",
-    "vite": "^8.3.8",
+    "vite": "^8.4.0",
     "vite-plugin-solid": "^2.11.16",
     "vitest": "catalog:"
   }
